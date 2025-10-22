@@ -1,4 +1,12 @@
-<h2 align="left">Hi 👋! My name is Anirudh !!! </h2>
+<h2 align="left">Hey, I'm Anirudh 👋
+
+  
+### Web3 & Fullstack Developer | Learning in Public | Building cool things with code 🚀  
+
+Welcome to my corner of GitHub!  
+I’m a builder who loves experimenting with Web3, fullstack apps, and creative tech — learning something new every day and sharing my journey in public.  
+
+ </h2>
 
 ###
 
@@ -70,5 +78,15 @@
     <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitter logo"  />
   </a>
 </div>
+
+###
+💬 Sharing my learning journey  
+🌍 Exploring Web3, fullstack dev, and AI  
+⚡ Always open to collaborations & ideas  
+
+> “The best way to learn is by building — and I’m just getting started.”  
+
+---
+⭐ **Follow to join the journey!**
 
 
