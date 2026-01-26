@@ -6,7 +6,13 @@
 Welcome to my corner of GitHub!  
 I’m a builder who loves experimenting with Web3, fullstack apps, and creative tech — learning something new every day and sharing my journey in public.  
 
+## 🏆 Achievements & Highlights
+
+🥇 **Winner — Smart India Hackathon 2025 (SIH’25)**  
+
  </h2>
+
+ 
 
 ###
 
