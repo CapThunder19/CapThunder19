@@ -3,7 +3,8 @@
 ###
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=23&pause=124&color=F73657&center=true&vCenter=true&width=435&lines=Smart+India+Hackathon+winner+2025;Rust+Systems+Programmer;Web3+%26+DeFi+Builder;Open+Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=100&color=F72137&center=true&vCenter=true&width=435&lines=Smart+India+hackathon+winner+2025;Rust+System+Programmer;Web3+%26+Defi+Builder;Open+Source+Contributor)](https://git.io/typing-svg)
+
 </div>
 
 
