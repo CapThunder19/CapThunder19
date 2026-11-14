@@ -1,71 +1,45 @@
-<h1 data-importer="text" align="left">Anirudh Patwal</h1>
+<h1 align="left">Hi, I'm Anirudh Patwal 👋</h1>
 
-###
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=100&color=F72137&center=true&vCenter=true&width=435&lines=Smart+India+hackathon+winner+2025;Rust+System+Programmer;Web3+%26+Defi+Builder;Open+Source+Contributor)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=100&color=F72137&center=true&vCenter=true&width=520&lines=Smart+India+Hackathon+Winner+2025;Bitcoin+%26+Cloud-Native+OSS+Contributor;Rust+Systems+Programmer;Web3+%26+DeFi+Builder)](https://git.io/typing-svg)
 
 </div>
 
+<p align="left">
+3rd-year CS undergrad who builds things from the ground up: Rust systems, Bitcoin tooling, cloud-native backends and full-stack Web3 products.
+I contribute to open-source projects in the <b>Bitcoin</b> and <b>CNCF</b> ecosystems, with <b>35+ merged pull requests</b>
+</p>
 
-<h2 data-importer="text" align="left">About me</h2>
+## 🌍 Open source
 
-###
+- [**Jam**](https://github.com/joinmarket-webui/jam/pulls?q=is%3Apr+author%3ACapThunder19+is%3Amerged): Bitcoin privacy wallet
+- [**Volcano**](https://github.com/volcano-sh/volcano/pulls?q=is%3Apr+author%3ACapThunder19) ([agentcube](https://github.com/volcano-sh/agentcube/pulls?q=is%3Apr+author%3ACapThunder19)): CNCF batch scheduling and AI-agent sandboxes
+- [**AnkiDroid**](https://github.com/ankidroid/Anki-Android/pulls?q=is%3Apr+author%3ACapThunder19+is%3Amerged): Anki flashcards for Android
+- [**Floresta**](https://github.com/getfloresta/Floresta/pulls?q=is%3Apr+author%3ACapThunder19+is%3Amerged): lightweight Bitcoin node in Rust
 
-<p data-importer="text" align="left">I'm a full-stack developer who enjoys building products from the ground up from modern web applications and Web3 protocols to systems programming projects in Rust.<br><br>🌱 Currently exploring:<br><br>- Systems Programming with Rust<br>- Distributed Systems & Databases<br>- Web3 & DeFi Protocols<br>- Backend Engineering<br>- AI-Powered Applications<br>- OpenSource<br><br>
-  
- ###
+## 🏆 Achievements
 
- <h2 data-importer="text" align="left">🏆 Achievement</h2>
- 🥇 Winner — Smart India Hackathon 2025 (SIH'25)<br>
- 🥇 Winner —  Qie Hackathon (gaming track winner) -> QuantumQie
- <br>
+- 🥇 **Winner, Smart India Hackathon 2025** (SIH'25)
+- 🥇 **Winner, Qie Hackathon** (gaming track) with [QuantumQie](https://github.com/CapThunder19/QuantumQie)
+- 🦈 35+ merged pull requests in Bitcoin, CNCF and Rust open-source projects
 
-###
+## 🌱 Currently exploring
 
-<h2 data-importer="text" align="left">I code with</h2>
+Bitcoin protocol & privacy · Distributed systems & databases · Cloud-native infrastructure · AI-agent security
 
-###
+## 🛠️ I code with
 
-<div data-importer="techs" align="left">
-  <img src="https://skillicons.dev/icons?i=rust" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=solidity" height="40" alt="solidity logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=redis" height="40" alt="redis logo"  />
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=rust,go,ts,js,cpp,c,solidity&perline=13" height="40" alt="languages" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,postgres,mongodb,redis,docker,kubernetes,linux,git&perline=13" height="40" alt="tools" />
 </div>
-<br><br><br>
 
-###
+## 📊 Stats
 
-
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=capthunder19&show_icons=true&theme=github_dark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=capthunder19&theme=github_dark)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=capthunder19&layout=compact&theme=github_dark)
-
-
-###
+<div align="left">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=capthunder19&show_icons=true&theme=github_dark" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=capthunder19&layout=compact&theme=github_dark" height="165" alt="Top languages" />
+</div>
+<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=capthunder19&theme=github_dark" alt="Streak" />
