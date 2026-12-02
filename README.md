@@ -22,6 +22,7 @@ I contribute to open-source projects in the <b>Bitcoin</b> and <b>CNCF</b> ecosy
 
 - 🥇 **Winner, Smart India Hackathon 2025** (SIH'25)
 - 🥇 **Winner, Qie Hackathon** (gaming track) with [QuantumQie](https://github.com/CapThunder19/QuantumQie)
+- 🥇 **Winner, Mezo Buildathon** 120 usdt with [ferry](https://github.com/CapThunder19/ferry)
 - 🦈 35+ merged pull requests in Bitcoin, CNCF and Rust open-source projects
 
 ## 🌱 Currently exploring
